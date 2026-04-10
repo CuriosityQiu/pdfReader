@@ -23,7 +23,7 @@ retrieval:
 generation:
   llm_model: "doubao-seed-1-6-lite-251015"
   local_embedding_model: "BAAI/bge-base-zh-v1.5"
-  openai_api_key: "d9b71333-86fe-4f51-84af-b64a0e9c37bf"
+  openai_api_key: ""
   openai_base_url: "https://ark.cn-beijing.volces.com/api/v3"  # 火山引擎API端点
   max_tokens: 1000
   temperature: 0.1
