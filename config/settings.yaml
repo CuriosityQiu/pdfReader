@@ -1,0 +1,37 @@
+# 系统配置
+system:
+  name: "MultiModalRAGSystem"
+  version: "1.0.0"
+  debug: true
+
+# 文档处理配置
+parsing:
+  chunk_size: 500
+  chunk_overlap: 50
+  max_pages: 50
+  ocr_enabled: false  # 禁用OCR
+
+# 检索配置
+retrieval:
+  top_k: 10
+  use_hybrid: true
+  vector_weight: 0.7
+  keyword_weight: 0.3
+  rerank_enabled: false  # 禁用复杂重排序
+
+# 生成配置
+generation:
+  llm_model: "doubao-seed-1-6-lite-251015"
+  local_embedding_model: "BAAI/bge-base-zh-v1.5"
+  openai_api_key: "d9b71333-86fe-4f51-84af-b64a0e9c37bf"
+  openai_base_url: "https://ark.cn-beijing.volces.com/api/v3"  # 火山引擎API端点
+  max_tokens: 1000
+  temperature: 0.1
+  require_citations: true
+
+# 路径配置
+paths:
+  data_dir: "./data"
+  input_dir: "./data/input_pdfs"
+  database_dir: "./data/database"
+  logs_dir: "./logs"
